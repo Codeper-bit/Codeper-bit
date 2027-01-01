@@ -144,17 +144,15 @@ interests = {
 
 ---
 
+
 ## `05` / GITHUB METRICS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Codeper-bit&show_icons=true&theme=github_dark&hide_border=true&bg_color=080B0A&title_color=9BE5B1&icon_color=9BE5B1&text_color=C6D2CA" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Codeper-bit&layout=compact&theme=github_dark&hide_border=true&bg_color=080B0A&title_color=9BE5B1&text_color=C6D2CA" width="49%"/>
+<img src="./github-metrics.svg" width="100%" alt="GitHub activity and contribution metrics" />
 
 </div>
 
----
 
 ## `06` / CONNECT
 
