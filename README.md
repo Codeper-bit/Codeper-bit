@@ -1,144 +1,175 @@
 
 <div align="center">
 
-# Codeper-bit
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080B0A,50:101A15,100:182820&text=CODEPER-BIT&fontColor=E4F5E9&fontSize=65&fontAlignY=45&desc=SOFTWARE%20ENGINEER%20%2F%20INDEPENDENT%20BUILDER&descSize=13&descAlignY=65&stroke=8BCB9B&strokeWidth=1" width="100%" />
 
-### Software Engineer · Backend Development · Independent Builder
+<br/>
 
-Building software, exploring systems, and turning ideas into products.
+`PYTHON` / `BACKEND ENGINEERING` / `SYSTEMS` / `BUILDING`
 
-<p>
-  <a href="mailto:olajidedaniel122@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_me-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/Codeper-bit">
-    <img src="https://img.shields.io/badge/GitHub-Codeper--bit-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://smartportfolio-rust.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-6366F1?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+<br/>
 
-</div>
-
----
-
-## 👋 About Me
-
-I'm Daniel, a Software Engineering student at the Federal University of Technology, Akure (FUTA), Nigeria.
-
-I'm interested in building reliable backend systems, understanding software infrastructure, and developing products that solve meaningful problems.
-
-I enjoy going beyond making applications work. I want to understand the engineering decisions behind them: database architecture, asynchronous execution, API design, system reliability, and performance.
-
-- 🔭 Building independent software projects.
-- ⚙️ Exploring backend engineering and system design.
-- 🧠 Learning how complex software systems work under the hood.
-- 🌱 Exploring distributed systems, infrastructure, and agentic applications.
-- 🤝 Contributing to open-source projects and learning through collaboration.
-- 🚀 Interested in building products with real-world impact.
-
----
-
-## 🛠️ Technology Stack
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css" />
-</p>
-
-**Backend & Databases**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,postgres,redis,supabase" />
-</p>
-
-**Frontend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind" />
-</p>
-
-**Tools & Development Environment**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 01. Roots
-
-**Keep the story. Keep the language.**
-
-A project exploring how AI can help preserve cultural stories and indigenous languages while keeping storytellers in control of their narratives.
-
-- Audio transcription and translation workflows.
-- Human review and approval of AI-generated content.
-- Focus on cultural preservation and language accessibility.
-
-**Stack:** Python · FastAPI · React · PostgreSQL · Supabase
-
-<p>
-  <a href="https://roots-one-eta.vercel.app">Live Project</a> ·
-  <a href="https://github.com/Codeper-bit/roots">Source Code</a>
-</p>
-
-### 02. CivicReady
-
-An independent product initiative focused on helping people prepare official applications, understand requirements, and identify potential mistakes before submission.
-
-**Focus:** Application readiness · Requirements validation · Backend engineering
-
-### 03. Open Source
-
-Exploring existing codebases, improving engineering skills, and contributing to open-source software.
-
----
-
-## 🧩 What I'm Exploring
-
-- Backend architecture and scalable APIs.
-- Asynchronous programming and concurrency.
-- Database design and query optimization.
-- Distributed systems and infrastructure.
-- AI-powered applications and agentic workflows.
-- Developer tools and software reliability.
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Codeper-bit&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Codeper-bit&layout=compact&theme=github_dark&hide_border=true" />
-
-<img width="95%" src="https://streak-stats.demolab.com?user=Codeper-bit&theme=github-dark-blue&hide_border=true" />
+<a href="https://github.com/Codeper-bit">
+<img src="https://img.shields.io/badge/GITHUB-CODEPER--BIT-111713?style=flat-square&logo=github&logoColor=white"/>
+</a>
+<a href="mailto:olajidedaniel122@gmail.com">
+<img src="https://img.shields.io/badge/CONTACT-EMAIL-111713?style=flat-square&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://smartportfolio-rust.vercel.app">
+<img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-111713?style=flat-square&logo=vercel&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
+## `01` / PROFILE
 
-I'm open to meaningful technical conversations, open-source collaborations, engineering opportunities, and connections with people building interesting products.
+Software Engineering student at the Federal University of Technology, Akure, Nigeria.
 
-<p align="center">
-  <a href="mailto:olajidedaniel122@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/daniel-olamilekan-a939b0449/">LinkedIn</a> ·
-  <a href="https://github.com/Codeper-bit">GitHub</a> ·
-  <a href="https://smartportfolio-rust.vercel.app">Portfolio</a>
-</p>
+I build software with a particular interest in backend engineering, infrastructure, and systems that solve practical problems.
+
+I care about what happens beyond the interface: how data moves, how services communicate, how databases are structured, and how engineering decisions affect reliability and scalability.
+
+Currently focused on:
+
+- Backend development and API architecture
+- Database engineering and asynchronous systems
+- System design and infrastructure
+- Open-source software
+- AI-powered and agentic applications
+- Independent product development
+
+---
+
+## `02` / TECHNICAL ARSENAL
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=python,js" />
+
+**BACKEND**
+
+<img src="https://skillicons.dev/icons?i=fastapi" />
+
+**DATABASES**
+
+<img src="https://skillicons.dev/icons?i=postgres,supabase" />
+
+</td>
+<td width="50%" valign="top">
+
+**FRONTEND**
+
+<img src="https://skillicons.dev/icons?i=react,tailwind" />
+
+**TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+**ALSO WORKING WITH**
+
+`SQL` `asyncpg` `REST APIs`
+
+</td>
+</tr>
+</table>
+
+---
+
+## `03` / SELECTED WORK
+
+### ROOTS
+
+`CULTURAL PRESERVATION` `AI` `BACKEND`
+
+A platform exploring how AI can help preserve cultural stories and indigenous languages without taking control away from the storyteller.
+
+- Audio transcription and translation
+- Human review and approval workflows
+- Language preservation
+
+**Stack:** Python / FastAPI / React / PostgreSQL / Supabase
+
+[VIEW PROJECT ↗](https://roots-one-eta.vercel.app/) &nbsp; | &nbsp; [SOURCE CODE ↗](https://github.com/Codeper-bit/roots)
+
+---
+
+### CIVICREADY
+
+`PRODUCT DEVELOPMENT` `APPLICATION READINESS`
+
+Building towards a platform that helps people understand official application requirements, prepare necessary information, and identify potential mistakes before submission.
+
+**Focus:** Requirements / Validation / Application preparation
+
+---
+
+### OPEN SOURCE
+
+`COLLABORATION` `ENGINEERING`
+
+Exploring real-world repositories, understanding existing implementations, testing software, and contributing improvements.
+
+[EXPLORE MY REPOSITORIES ↗](https://github.com/Codeper-bit?tab=repositories)
+
+---
+
+## `04` / CURRENT EXPLORATIONS
+
+```python
+interests = {
+    "engineering": [
+        "System Design",
+        "Distributed Systems",
+        "Backend Infrastructure",
+        "Database Engineering"
+    ],
+    "building": [
+        "Developer Tools",
+        "Agentic Systems",
+        "AI-powered Products"
+    ],
+    "growth": [
+        "Open Source",
+        "Software Architecture",
+        "Entrepreneurship"
+    ]
+}
+```
+
+---
+
+## `05` / GITHUB METRICS
 
 <div align="center">
 
-### Build. Understand. Improve. Repeat.
+<img src="https://github-readme-stats.vercel.app/api?username=Codeper-bit&show_icons=true&theme=github_dark&hide_border=true&bg_color=080B0A&title_color=9BE5B1&icon_color=9BE5B1&text_color=C6D2CA" width="49%"/>
 
-<sub>Always learning. Always building.</sub>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Codeper-bit&layout=compact&theme=github_dark&hide_border=true&bg_color=080B0A&title_color=9BE5B1&text_color=C6D2CA" width="49%"/>
+
+</div>
+
+---
+
+## `06` / CONNECT
+
+Interested in engineering opportunities, open-source collaboration, and building meaningful technology.
+
+<div align="center">
+
+[LINKEDIN](https://www.linkedin.com/in/daniel-olamilekan-a939b0449/) &nbsp; / &nbsp;
+[EMAIL](mailto:olajidedaniel122@gmail.com) &nbsp; / &nbsp;
+[PORTFOLIO](https://smartportfolio-rust.vercel.app)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=8BCB9B" width="100%"/>
+
+`BUILD WITH INTENT. ENGINEER WITH PURPOSE.`
 
 </div>
